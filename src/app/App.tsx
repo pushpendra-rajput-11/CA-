@@ -630,13 +630,16 @@ export default function App() {
 
       {/* Hero Section */}
       <section
-        id="home"
-        className={`relative min-h-screen flex items-center ${
-          darkMode
-            ? "bg-gradient-to-br from-gray-900 via-gray-800 to-blue-900"
-            : "bg-gradient-to-br from-blue-50 via-white to-indigo-50"
-        } overflow-hidden`}
-      >
+  id="home"
+  className={`relative w-full pt-[168px] pb-20 sm:pt-[144px] lg:pt-[120px]
+  ${
+    darkMode
+      ? "bg-gradient-to-br from-gray-900 via-gray-800 to-blue-900"
+      : "bg-gradient-to-br from-blue-50 via-white to-indigo-50"
+  } overflow-hidden`}
+>
+
+
         {/* Animated Background Elements */}
         <motion.div
           className={`absolute top-20 right-20 w-72 h-72 ${
